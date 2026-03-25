@@ -1,0 +1,39 @@
+{
+  "chart": {
+    "title": "Global annual number of reported artificial intelligence incidents and controversies",
+    "subtitle": "Notable incidents include a “deepfake” video of Ukrainian President Volodymyr Zelenskyy surrendering, and U.S. prisons using AI to monitor their inmates’ calls.",
+    "note": "Reported incidents likely undercount actual incidents, especially in the earliest years of tracking.",
+    "citation": "AI Incident Database via AI Index (2025)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/annual-reported-ai-incidents-controversies?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "World"
+    ]
+  },
+  "columns": {
+    "Annual reported artificial intelligence incidents and controversies": {
+      "titleShort": "Annual reported artificial intelligence incidents and controversies",
+      "titleLong": "Annual reported artificial intelligence incidents and controversies",
+      "descriptionShort": "Notable incidents include a “deepfake” video of Ukrainian President Volodymyr Zelenskyy surrendering, and U.S. prisons using AI to monitor their inmates’ calls.",
+      "descriptionKey": [
+        "The AI Incident Database (AIID) tracks cases of ethical misuse of AI, such as fatal accidents or wrongful arrests caused by AI systems.",
+        "It relies on public media reports, so the actual number of incidents is likely underreported.",
+        "In 2024, there was active discussion around how to define and track “serious” incidents, but no agreed standard has emerged.",
+        "These conversations highlight the need for better reporting to more accurately document AI-related risks and their consequences.",
+        "The number of AI incidents is continuously updated, including for past years, so the numbers reported here may differ from the latest figures on the AI Incident Database."
+      ],
+      "shortUnit": "",
+      "unit": "incidents",
+      "timespan": "2012-2024",
+      "type": "Integer",
+      "owidVariableId": 1025675,
+      "shortName": "number_of_ai_incidents",
+      "lastUpdated": "2025-04-08",
+      "nextUpdate": "2026-04-08",
+      "citationShort": "AI Incident Database via AI Index (2025) – with minor processing by Our World in Data",
+      "citationLong": "AI Incident Database via AI Index (2025) – with minor processing by Our World in Data. “Annual reported artificial intelligence incidents and controversies” [dataset]. AI Incident Database via AI Index, “AI Index Report” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1025675.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-03-22",
+  "activeFilters": {}
+}

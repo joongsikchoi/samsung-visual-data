@@ -1,0 +1,4 @@
+.venv/
+AI INCIDENT DATABASE (AIID) 스냅샷 DB
+__pycache__/
+*.pyc
